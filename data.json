@@ -1,12 +1,8 @@
 {
-  "ts": "2026-12-04T19:04:10.033564+00:00",
+  "ts": "2026-12-04T20:12:20.964979+00:00",
   "model_version": "4.0.0",
-  "btc": 49136.14,
+  "btc": 48463.83,
   "btc_price_history": [
-    {
-      "t": 1789344000000,
-      "btc": 78189.21
-    },
     {
       "t": 1789430400000,
       "btc": 75644.48
@@ -242,97 +238,101 @@
     {
       "t": 1796169600000,
       "btc": 58934.83
+    },
+    {
+      "t": 1796256000000,
+      "btc": 52853.16
     }
   ],
-  "btc_24h": -5.591,
-  "btc_mcap": 987232909551.783,
+  "btc_24h": -7.93,
+  "btc_mcap": 971577671597.5968,
   "fng": 4,
   "fng_cls": "Extreme Fear",
-  "dom": 55.4,
-  "dvol": 47.92,
+  "dom": 55.1,
+  "dvol": 48.07,
   "dvol_is_fallback": false,
-  "sfc_base": 54.086539090377684,
-  "sfc_effective": 54.086539090377684,
-  "news_stress": 4.3,
+  "sfc_base": 52.99591750445235,
+  "sfc_effective": 52.99591750445235,
+  "news_stress": 1.4,
   "news_headlines": [
     "\ud83d\udd34[Lt][Google:Fed] Fed rate hike seen next week, with two on tap in 2027 - Yahoo Finance",
     "\ud83d\udd34[Lt][Investing.co] Fed rate hike seen next week, with two on tap in 2027",
-    "\ud83d\udd34[Rt][BitcoinMag] TD Cowen Says Quantum Risk Is Real, but Bitcoin Has Not Been Broken",
-    "\ud83d\udd34[Rt][BeInCrypto] Coinbase Impersonation Scam Was 50% Bigger Than First Reported, Prosecutors",
-    "\ud83d\udd34[Rt][U.Today] 'Bitcoin Is Fine': $1 Million BTC Advocate Samson Mow Says as Market Crash ",
-    "\u26aa[Lt][Investing.co] US unveils prediction market rules for sports, war, affirming support for i",
-    "\u26aa[Lt][Investing.co] Wall St slides as Nvidia, OpenAI fuel fresh AI jitters",
-    "\u26aa[Lt][Google:Fed] The Federal Reserve to update its interest rate policy next week amid infla"
+    "\ud83d\udd34[Rt][BeInCrypto] Did Cloudflare CEO Intentionally Crash Bitcoin To Pump His Own Stock?",
+    "\u26aa[Lt][Google:Fed] The Federal Reserve to update its interest rate policy next week amid infla",
+    "\u26aa[Rt][BitcoinMag] Standard Chartered Slashes Bitcoin Forecast to $60,000 on Quantum Fears",
+    "\u26aa[Lt][Investing.co] Wall Street sinks as Nvidia\u00a0fuels fresh AI jitters",
+    "\u26aa[Lt][Investing.co] Christine Lagarde picked to head World Economic Forum, host of Davos summit",
+    "\u26aa[Lt][Investing.co] US suffers surprise job losses in November, but labor market not unraveling"
   ],
-  "news_sentiment": -0.029,
+  "news_sentiment": 0.015,
   "news_stats": {
-    "total_articles": 69,
+    "total_articles": 68,
     "sources_hit": 13,
-    "stress_raw": 4.3,
-    "stress_capped": 4.3
+    "stress_raw": 1.4,
+    "stress_capped": 1.4
   },
   "m2_yoy": 5.89,
   "liq_mod": 0.0,
-  "liq_total_24h": 147139744.78,
-  "liq_long_vol": 102116931.52,
-  "liq_short_vol": 45022813.26,
-  "zone": "HIGH",
-  "floor_buffer": 15946,
-  "floor_total": 33190,
-  "regime": "STRESS",
+  "liq_total_24h": 98042708.53999999,
+  "liq_long_vol": 97298889.8,
+  "liq_short_vol": 743818.74,
+  "zone": "CRITICAL",
+  "floor_buffer": 15410,
+  "floor_total": 33053,
+  "regime": "CAPITULATION",
   "regime_zone_divergence": false,
   "regime_zone_divergence_note": null,
-  "regime_prob": 0.432,
-  "transition_risk": 0.43,
+  "regime_prob": 0.425,
+  "transition_risk": 0.0,
   "dxy": 105.01,
   "pc_oi": 0.84,
-  "pc_vol": 1.12,
-  "dv_sfc": 0.325,
+  "pc_vol": 1.09,
+  "dv_sfc": 0.318,
   "phi": 1.0,
   "state": "STRUCTURAL DECAY",
   "signal": "REDUCE LEVERAGE",
   "factors": {
-    "Lt": -0.1391452310395352,
-    "St": -1.155389500360017,
+    "Lt": -0.15639004292494724,
+    "St": -1.1530026383005465,
     "Rt": -3.0,
-    "Ft": 0.06250912116316532,
+    "Ft": 0.052086039603211565,
     "Sc": -0.4713919141652614
   },
   "ath": 126080,
   "ath_date": "2025-10-06T10:57:42.000Z",
-  "rsi_14": 40.89,
+  "rsi_14": 40.66,
   "rsi_regime": "NEUTRAL",
   "sopr_proxy": 0.9854,
   "sopr_signal": "MILD_DISTRESS",
   "sopr_score": 0.65,
-  "cascade_risk": 0.388,
+  "cascade_risk": 0.984,
   "liq_density": 1.0,
-  "liq_pressure": "BALANCED",
-  "composite_confidence": 0.175,
+  "liq_pressure": "LONG_SQUEEZE",
+  "composite_confidence": 0.126,
   "confidence_components": {
     "method_agree": 0.0,
-    "low_stress_boost": 0.0367,
+    "low_stress_boost": 0.0376,
     "rsi": 0.03,
     "sopr": 0.0,
     "dvol": 0.05,
     "macro_penalty": 0.13,
-    "macro_confidence": 0.207,
-    "execution_risk": 0.155,
-    "cascade_risk_raw": 0.388,
+    "macro_confidence": 0.208,
+    "execution_risk": 0.394,
+    "cascade_risk_raw": 0.984,
     "funding_imbalance": 0.0,
     "squeeze_magnitude": 0.0,
-    "cascade_penalty": -0.155,
+    "cascade_penalty": -0.394,
     "fear_penalty": -0.06,
     "news_penalty": -0.0,
     "vol_penalty": -0.0,
     "transition_penalty": -0.0
   },
   "m1_klr": 40.7,
-  "m2_logit": 62.1,
+  "m2_logit": 62.5,
   "m3_bayes": 14.8,
   "m4_ewc": 30.3,
-  "m5_qreg": 64.3,
-  "m6_regime_score": 70.9,
+  "m5_qreg": 64.7,
+  "m6_regime_score": 71.0,
   "method_agreement": 0.0,
   "m7_fisher": 0.1,
   "m7_detail": {
@@ -356,7 +356,7 @@
   },
   "m11_var": 0.25,
   "m11_detail": {
-    "var_95": -0.1848,
+    "var_95": -0.192,
     "es_95": -0.2179
   },
   "m12_jump": 0.15,
@@ -366,30 +366,30 @@
   },
   "m13_funding": 0.15,
   "m13_detail": {
-    "funding_rate": -2.9e-05,
-    "accel": -2.5e-05
+    "funding_rate": -2e-05,
+    "accel": -3.8e-05
   },
-  "m14_skew": 0.8,
+  "m14_skew": 0.65,
   "m14_detail": {
-    "skew": 0.2157,
-    "put_iv": 107.86,
-    "call_iv": 88.62
+    "skew": 0.1588,
+    "put_iv": 110.93,
+    "call_iv": 96.09
   },
   "m15_concentration": 0.1,
   "m15_detail": {
     "hhi": 0.0062,
-    "top3_share": 0.058
+    "top3_share": 0.057
   },
   "m16_regime_ml": 0.45,
   "m16_detail": {
     "p_crisis": 0.45,
-    "recent_mean": 0.0007,
-    "recent_std": 0.1337
+    "recent_mean": 0.0003,
+    "recent_std": 0.1342
   },
   "m17_granger": 0.1,
   "m17_detail": {
-    "corr": -0.294,
-    "lag_corr": 0.074
+    "corr": -0.293,
+    "lag_corr": 0.071
   },
   "m18_entropy": 0.75,
   "m18_detail": {
@@ -402,19 +402,19 @@
     "mi_raw": 0.025
   },
   "new_methods_active": 9,
-  "new_methods_avg": 0.59,
+  "new_methods_avg": 0.581,
   "inst_methods_active": 11,
-  "inst_methods_avg": 0.532,
+  "inst_methods_avg": 0.32,
   "sc_methods_active": 5,
   "total_methods_active": 40,
-  "m20_obi": 0.75,
+  "m20_obi": 0.4,
   "m20_detail": {
-    "obi_change": "SELL_SURGE",
-    "obi_delta": -0.6957,
-    "obi": -0.5875,
-    "obi_norm": 0.2062,
-    "bid_vol": 1.04,
-    "ask_vol": 4.01
+    "obi_change": "STABLE",
+    "obi_delta": -0.047,
+    "obi": 0.4544,
+    "obi_norm": 0.7272,
+    "bid_vol": 6.53,
+    "ask_vol": 2.45
   },
   "m21_trade_flow": 0.3,
   "m21_detail": {
@@ -426,28 +426,35 @@
   },
   "m22_spread": 0.25,
   "m22_detail": {
-    "spread_bps": 0.002,
-    "range_bps": 1153.23,
-    "bid": 49205.22,
-    "ask": 49205.23,
-    "mid": 49201.21,
+    "spread_bps": 0.0021,
+    "range_bps": 1315.83,
+    "bid": 48525.92,
+    "ask": 48525.93,
+    "mid": 48525.93,
     "spread_change": "STABLE",
-    "spread_delta": 0.0
+    "spread_delta": -0.0
   },
-  "m23_liquidity": null,
-  "m23_detail": null,
+  "m23_liquidity": 0.15,
+  "m23_detail": {
+    "slippage_pct": 0.042,
+    "levels_used_buy": 88,
+    "levels_used_sell": 999,
+    "mid_price": 48514.01,
+    "liq_change": "STABLE",
+    "slippage_delta": -0.019
+  },
   "m24_cape": 0.1,
   "m24_detail": {
-    "cape": 0.6588,
-    "current_price": 49006.75,
-    "sma_1y_realized": 74382.65
+    "cape": 0.6496,
+    "current_price": 48314.94,
+    "sma_1y_realized": 74380.76
   },
   "m25_minsky": 0.15,
   "m25_detail": {
-    "funding_rate": 0,
-    "funding_8h": -2.845e-05,
-    "accel": 4e-06,
-    "oi_futures": 1689376650,
+    "funding_rate": -1.9e-05,
+    "funding_8h": -2.075e-05,
+    "accel": -1.4e-05,
+    "oi_futures": 1680850980,
     "minsky_stage": "NORMAL"
   },
   "m26_kahneman": 0.325,
@@ -455,17 +462,17 @@
     "loss_aversion": 0.55,
     "anchoring": 0.15,
     "fear": 0.2,
-    "realized_price": 64337.83,
+    "realized_price": 64314.76,
     "ath": 126080.0,
-    "pl_pct": -23.63
+    "pl_pct": -24.65
   },
   "m27_taleb": 0.537,
   "m27_detail": {
-    "dvol": 82.98,
-    "skewness": -0.834,
-    "max_drawdown": 0.4341,
-    "vol_7d_ann": 0.877,
-    "vol_90d_ann": 0.8298,
+    "dvol": 85.86,
+    "skewness": -0.9455,
+    "max_drawdown": 0.4421,
+    "vol_7d_ann": 0.9282,
+    "vol_90d_ann": 0.8586,
     "term": "1W>3M",
     "tail_danger": "ELEVATED"
   },
@@ -486,21 +493,21 @@
     "fsi_score": 0.35,
     "components": {
       "credit_growth": 5.89,
-      "asset_vol": 83.04,
+      "asset_vol": 87.23,
       "yield_curve": 0.21,
       "hy_spread": 3.5,
-      "top3_concentration": 0.058,
+      "top3_concentration": 0.057,
       "fng": 6
     },
     "stability": "NORMAL"
   },
   "m31_altman": 0.15,
   "m31_detail": {
-    "z_score": 6.203,
+    "z_score": 6.187,
     "x1_liquidity": 0.0,
     "x2_network": 0.0,
-    "x3_efficiency": 0.691,
-    "x4_oi_ratio": 0.207,
+    "x3_efficiency": 0.682,
+    "x4_oi_ratio": 0.208,
     "x5_turnover": 10,
     "zone": "SAFE"
   },
@@ -512,12 +519,12 @@
     "mcap_30d_ago": 257993079988.0,
     "status": "ok"
   },
-  "m77_ssr": 0.666,
+  "m77_ssr": 0.671,
   "m77_detail": {
-    "ssr": 4.02,
+    "ssr": 3.96,
     "stablecoin_mcap": 245311287145.0,
-    "btc_mcap": 987232909552.0,
-    "label": "MODERATE",
+    "btc_mcap": 971577671598.0,
+    "label": "HIGH_BUYING_POWER",
     "status": "ok"
   },
   "m78_exchange_flow": 0.282,
@@ -539,15 +546,15 @@
   },
   "m80_dominance": 0.95,
   "m80_detail": {
-    "dominance_pct": 13.76,
+    "dominance_pct": 13.92,
     "stablecoin_mcap": 245311287145.0,
-    "total_crypto_mcap": 1782216847673.0,
-    "dom_change_30d": -0.71,
+    "total_crypto_mcap": 1762889615355.0,
+    "dom_change_30d": -0.72,
     "trend": "FALLING",
     "status": "ok"
   },
-  "sli_score": 47.9,
-  "sli_stress": 0.521,
+  "sli_score": 48.1,
+  "sli_stress": 0.519,
   "sli_label": "NEUTRAL",
   "sli_available": true,
   "sli_components": {
@@ -572,9 +579,9 @@
       "contribution": -0.06
     },
     "ssr": {
-      "score": 0.354,
+      "score": 0.33,
       "weight": 0.15,
-      "contribution": 0.0219
+      "contribution": 0.0255
     },
     "supply_growth": {
       "score": 0.941,
@@ -587,29 +594,27 @@
       "contribution": -0.0051
     }
   },
-  "sli_usdt_growth": -3.25,
-  "sli_usdc_growth": -3.68,
-  "sli_growth_divergence": 0.43,
+  "sli_usdt_growth": -3.24,
+  "sli_usdc_growth": -3.7,
+  "sli_growth_divergence": 0.46,
   "treasury_aum_usd": null,
   "treasury_growth_30d_pct": null,
   "treasury_n_assets": null,
   "treasury_per_asset": null,
   "treasury_available": false,
-  "micro_change_flags": {
-    "obi": "SELL_SURGE"
-  },
-  "micro_trend_score": 0.333,
-  "micro_deteriorating": true,
-  "m32_qlstm": 0.1296,
+  "micro_change_flags": {},
+  "micro_trend_score": null,
+  "micro_deteriorating": null,
+  "m32_qlstm": 0.1336,
   "m32_active": true,
   "m32_adjustment_pp": 0,
-  "m32_adjustment_display_pp": -2.0561,
+  "m32_adjustment_display_pp": -1.9816,
   "m32_note": "QLSTM nudge disabled 2026-11-27: production checkpoint was trained on a circular target (val_loss 8e-08); display-only until retrained + walk-forward validated",
-  "m32_garch_residual": 38.8681,
-  "m32_garch_volatility": 1.5803,
-  "m32_hybrid_pred": 51.8326,
+  "m32_garch_residual": 38.8986,
+  "m32_garch_volatility": 2.3799,
+  "m32_hybrid_pred": 52.262,
   "m32_proadapt_weight": 0.5,
-  "m32_proadapt_final": 51.8326,
+  "m32_proadapt_final": 52.262,
   "m32_mamba": null,
   "m32_mamba_active": false,
   "m32_mamba_short": null,
@@ -711,24 +716,24 @@
   "etf_methods_active": 2,
   "m81_etf_flow": 0.85,
   "m81_detail": {
-    "m81_avg_flow_5d_btc": -6725.4,
-    "m81_latest_flow_btc": -14563.6,
+    "m81_avg_flow_5d_btc": -6818.7,
+    "m81_latest_flow_btc": -14765.7,
     "m81_flow_trend": "OUTFLOW",
-    "m82_cumulative_btc": 1017676.6,
+    "m82_cumulative_btc": 1031794.2,
     "m82_cumulative_usd": 50004700000,
-    "m82_trend_20d_btc": 34186.6,
+    "m82_trend_20d_btc": 34660.9,
     "flows_count": 743,
     "recent_days": 5,
     "status": "ok"
   },
   "m82_etf_holdings": 0.25,
   "m82_detail": {
-    "m81_avg_flow_5d_btc": -6725.4,
-    "m81_latest_flow_btc": -14563.6,
+    "m81_avg_flow_5d_btc": -6818.7,
+    "m81_latest_flow_btc": -14765.7,
     "m81_flow_trend": "OUTFLOW",
-    "m82_cumulative_btc": 1017676.6,
+    "m82_cumulative_btc": 1031794.2,
     "m82_cumulative_usd": 50004700000,
-    "m82_trend_20d_btc": 34186.6,
+    "m82_trend_20d_btc": 34660.9,
     "flows_count": 743,
     "recent_days": 5,
     "status": "ok"
@@ -754,21 +759,21 @@
   "m85_detail": {
     "regime": "NEUTRAL"
   },
-  "dxy_btc_corr": -0.07,
+  "dxy_btc_corr": -0.075,
   "dxy_gate_regime": "MIXED",
   "xai_top_features": null,
-  "ml_ensemble_score": 0.171,
-  "ml_ensemble_confidence": 0.658,
-  "ml_ensemble_msg": "ML=0.171 (CALM)",
-  "ml_accuracy": 0.7984,
+  "ml_ensemble_score": 0.198,
+  "ml_ensemble_confidence": 0.603,
+  "ml_ensemble_msg": "ML=0.198 (CALM)",
+  "ml_accuracy": 0.7937,
   "ml_total_labeled": 1905,
-  "ml_correct": 1521,
+  "ml_correct": 1512,
   "ml_accuracy_reliable": true,
-  "ml_majority_baseline": 0.9165,
+  "ml_majority_baseline": 0.9118,
   "ml_skill_vs_baseline": -0.1181,
-  "ml_recall_stress": 0.327,
-  "ml_balanced_accuracy": 0.5842,
-  "ml_stress_events": 159,
+  "ml_recall_stress": 0.3095,
+  "ml_balanced_accuracy": 0.575,
+  "ml_stress_events": 168,
   "m1_m6_weight_pct": 86.1,
   "m7_m19_weight_pct": 8.4,
   "m20_m31_weight_pct": 5.5,
@@ -922,7 +927,7 @@
   "reflexivity_divergence_detail": {
     "status": "ok",
     "experimental": true,
-    "price_roc": -0.0282,
+    "price_roc": -0.0292,
     "leverage_roc": 0.0,
     "mvrv_gap_now": 0.0104,
     "mvrv_gap_widening": 0.0,
@@ -933,9 +938,9 @@
   "behavioral_divergence_detail": {
     "status": "ok",
     "regime": "NO_DIVERGENCE",
-    "flow_direction_score": -0.29,
+    "flow_direction_score": -0.288,
     "price_direction": -1,
-    "btc_24h": -5.591,
+    "btc_24h": -7.93,
     "components_used": [
       "etf_flow",
       "whale_pressure",
@@ -944,7 +949,7 @@
     "component_values": {
       "etf_flow": -0.7,
       "whale_pressure": -0.126,
-      "stablecoin": -0.043
+      "stablecoin": -0.038
     }
   },
   "weight_optimizer_recommendations": {
@@ -996,34 +1001,34 @@
     },
     "SLI": {
       "recommended_weights": {
-        "dominance": 0.1315,
-        "exchange_flow": 0.0576,
-        "growth_divergence": 0.1315,
-        "reserve_ratio": 0.2629,
-        "ssr": 0.1152,
-        "supply_growth": 0.2629,
-        "velocity": 0.0384
+        "dominance": 0.1286,
+        "exchange_flow": 0.0623,
+        "growth_divergence": 0.1286,
+        "reserve_ratio": 0.2572,
+        "ssr": 0.1246,
+        "supply_growth": 0.2572,
+        "velocity": 0.0415
       },
       "detail": {
         "status": "ok",
         "points_used": 180,
         "avg_abs_correlation": {
           "dominance": 0.0,
-          "exchange_flow": 0.708,
+          "exchange_flow": 0.677,
           "growth_divergence": 0.0,
           "reserve_ratio": 0.0,
-          "ssr": 0.416,
+          "ssr": 0.354,
           "supply_growth": 0.0,
-          "velocity": 0.708
+          "velocity": 0.677
         },
         "independence_score": {
           "dominance": 1.0,
-          "exchange_flow": 0.292,
+          "exchange_flow": 0.323,
           "growth_divergence": 1.0,
           "reserve_ratio": 1.0,
-          "ssr": 0.584,
+          "ssr": 0.646,
           "supply_growth": 1.0,
-          "velocity": 0.292
+          "velocity": 0.323
         },
         "original_weights": {
           "dominance": 0.1,
@@ -1038,27 +1043,27 @@
     },
     "MPI": {
       "recommended_weights": {
-        "funding_rate": 0.2439,
-        "put_call": 0.2142,
-        "liquidation": 0.1857,
-        "basis": 0.1955,
-        "open_interest": 0.1607
+        "funding_rate": 0.2449,
+        "put_call": 0.2127,
+        "liquidation": 0.1894,
+        "basis": 0.1935,
+        "open_interest": 0.1595
       },
       "detail": {
         "status": "ok",
         "points_used": 180,
         "avg_abs_correlation": {
-          "funding_rate": 0.089,
+          "funding_rate": 0.079,
           "put_call": 0.0,
-          "liquidation": 0.133,
-          "basis": 0.087,
+          "liquidation": 0.109,
+          "basis": 0.09,
           "open_interest": 0.0
         },
         "independence_score": {
-          "funding_rate": 0.911,
+          "funding_rate": 0.921,
           "put_call": 1.0,
-          "liquidation": 0.867,
-          "basis": 0.913,
+          "liquidation": 0.891,
+          "basis": 0.91,
           "open_interest": 1.0
         },
         "original_weights": {
@@ -1071,20 +1076,20 @@
       }
     }
   },
-  "afe_macd_signal": -0.9456,
-  "afe_bb_width": 0.0098,
+  "afe_macd_signal": -0.9481,
+  "afe_bb_width": 0.0103,
   "afe_vwap": 0.0,
   "afe_obv_norm": 0.0,
   "afe_available": true,
   "xgb_meta_prediction": 2.86,
-  "xgb_meta_confidence": 0.903,
+  "xgb_meta_confidence": 0.904,
   "xgb_blend_weight": 0.0,
   "xgb_available": true,
   "hmm_regime": "NORMAL",
   "hmm_crisis_prob": 0.0,
   "hmm_available": false,
   "dw_regime": "NORMAL",
-  "dw_z_score": 0.654,
+  "dw_z_score": 0.655,
   "dw_weights": {
     "Lt": 0.25,
     "St": 0.2,
@@ -1093,17 +1098,17 @@
     "Sc": 0.15
   },
   "dw_factors": {
-    "Lt": 0.523,
-    "St": 0.693,
+    "Lt": 0.526,
+    "St": 0.692,
     "Rt": 1.0,
-    "Ft": 0.49,
+    "Ft": 0.491,
     "Sc": 0.579
   },
   "dw_sfc_adjustment": 0.0,
   "dw_available": true,
-  "mpi_score": 57.5,
-  "mpi_stress": 0.35,
-  "mpi_label": "NEUTRAL",
+  "mpi_score": 49.5,
+  "mpi_stress": 0.5,
+  "mpi_label": "CAUTIOUS",
   "mpi_available": true,
   "mpi_components": {
     "funding_rate": {
@@ -1117,14 +1122,14 @@
       "contribution": -0.01
     },
     "liquidation": {
-      "score": 0.55,
+      "score": 0.7,
       "weight": 0.2,
-      "contribution": 0.01
+      "contribution": 0.04
     },
     "basis": {
-      "score": 0.4,
+      "score": 0.65,
       "weight": 0.2,
-      "contribution": -0.02
+      "contribution": 0.03
     },
     "open_interest": {
       "score": 0.3,
@@ -1162,7 +1167,7 @@
   "mtf_available": true,
   "ewma_corrected": false,
   "ewma_available": false,
-  "ewma_display_value": 54.09,
+  "ewma_display_value": 53.0,
   "ewma_note": "display-only: correction computed but NOT applied (unvalidated damper)",
   "adv_regime": null,
   "adv_crisis_prob": null,
@@ -1172,21 +1177,21 @@
   "adv_regime_reliable": false,
   "adv_regime_fit_rows": 120,
   "adv_regime_note": "insufficient daily history for k-means+Markov regime (120 rows < 250); label/probabilities not published",
-  "adv_uncertainty": 0.402,
+  "adv_uncertainty": 0.397,
   "adv_confidence": "LOW_CONFIDENCE",
   "adv_trends_recession": 0.94,
   "adv_trends_crash": 0.94,
   "adv_reddit_sentiment": 0.0,
   "adv_reddit_label": "NEUTRAL",
-  "adv_cg_dd_ath": -0.611,
-  "bt_sharpe": 0.97,
-  "bt_sharpe_low": 0.13,
-  "bt_sharpe_high": 1.81,
-  "bt_max_dd": 0.1198,
-  "bt_win_rate": 0.618,
-  "bt_win_rate_low": 0.596,
-  "bt_win_rate_high": 0.64,
-  "bt_return": 0.345,
+  "adv_cg_dd_ath": -0.617,
+  "bt_sharpe": 0.96,
+  "bt_sharpe_low": 0.12,
+  "bt_sharpe_high": 1.8,
+  "bt_max_dd": 0.1202,
+  "bt_win_rate": 0.614,
+  "bt_win_rate_low": 0.592,
+  "bt_win_rate_high": 0.635,
+  "bt_return": 0.341,
   "bt_periods": 1905,
   "bt_stability": 0.346,
   "bt_calibration_note": "Limited stress events in training window \u2014 metrics are upper-bound estimates",
@@ -1220,27 +1225,27 @@
   "wfv_gap_30d_era_stable_block": false,
   "wfv_n_stress_pct": 29.0,
   "wfv_label": "WALK-FORWARD VALIDATED \u2014 reduced 4-input proxy (price, DXY, M2, FNG; St/Ft=0), NOT the full 90+ method live score",
-  "kelly_p_win": 0.175,
+  "kelly_p_win": 0.126,
   "kelly_b_payoff": 2.0,
   "kelly_fraction": 0.0,
   "kelly_half": 0.0,
   "kelly_quarter": 0.0,
   "kelly_override_reason": null,
   "signal_decision": "CASH",
-  "signal_threshold_mult": 1.0,
+  "signal_threshold_mult": 0.7,
   "signal_type": "STRESS",
   "signal_strength": 1.0,
-  "calibrated_confidence": 0.422,
+  "calibrated_confidence": 0.407,
   "reliability": "LOW",
   "reliability_reason": "LOW agreement (<0.50) \u2014 no consensus",
   "timing_precision": "LOW",
-  "alert_window_days": 31.8,
+  "alert_window_days": 33.2,
   "timeframe": "MONTHLY",
-  "readiness_score": 0.087,
+  "readiness_score": 0.063,
   "shock_factor": 0.0,
   "shock_event": null,
   "shock_severity": "NONE",
-  "sec_events": 1,
+  "sec_events": 0,
   "q9_available": false,
   "q9_articles": 0,
   "m65_cnn_attention": 0.5,
@@ -1251,7 +1256,7 @@
   "m68_available": true,
   "m68_agent_loaded": false,
   "m68_affects_sfc_score": false,
-  "m69_systemic_risk": 0.2158,
+  "m69_systemic_risk": 0.2159,
   "m69_btc_systemic_risk": 1.0,
   "m69_market_regime": "NORMAL",
   "m69_correlation_breakdown": false,
@@ -1318,35 +1323,35 @@
   "m71_lime_top_1_pct": 18.0,
   "m71_lime_top_3": "M1_KLR, M20_OBI, M25_Minsky",
   "prob_dist_available": true,
-  "predicted_mean": 54.09,
-  "predicted_std": 13.08,
-  "var_95": 32.57,
-  "es_975": 23.5,
-  "ci_90_lower": 32.57,
-  "ci_90_upper": 75.61,
-  "prob_stress": 0.9869,
-  "prob_critical": 0.6226,
-  "prob_crash_10pct": 0.3256,
-  "prob_calm": 0.0014,
+  "predicted_mean": 53.0,
+  "predicted_std": 13.78,
+  "var_95": 30.33,
+  "es_975": 20.78,
+  "ci_90_lower": 30.33,
+  "ci_90_upper": 75.66,
+  "prob_stress": 0.9789,
+  "prob_critical": 0.5861,
+  "prob_crash_10pct": 0.3056,
+  "prob_calm": 0.0029,
   "prob_quantiles": {
-    "q_01": 23.66,
-    "q_05": 32.57,
-    "q_10": 37.32,
-    "q_25": 45.27,
-    "q_50": 54.09,
-    "q_75": 62.9,
-    "q_90": 70.86,
-    "q_95": 75.61,
-    "q_99": 84.52
+    "q_01": 20.95,
+    "q_05": 30.33,
+    "q_10": 35.33,
+    "q_25": 43.71,
+    "q_50": 53.0,
+    "q_75": 62.28,
+    "q_90": 70.66,
+    "q_95": 75.66,
+    "q_99": 85.05
   },
-  "prob_sharpe": -0.312,
-  "prob_sortino": -0.469,
+  "prob_sharpe": -0.217,
+  "prob_sortino": -0.326,
   "prob_uncertainty_breakdown": {
     "method_disagreement_sigma": 3.0,
-    "confidence_sigma": 12.38,
+    "confidence_sigma": 13.11,
     "historical_noise_sigma": 3.0,
     "regime_multiplier": 1.0,
-    "final_sigma": 13.08
+    "final_sigma": 13.78
   },
   "dq_available": true,
   "dq_outliers": [],
@@ -1380,14 +1385,14 @@
       "CPI_YoY (CPIAUCSL)"
     ]
   },
-  "tail_risk_score": 42.2,
+  "tail_risk_score": 50.0,
   "tail_risk_severity": "ELEVATED",
   "tail_risk_available": true,
   "tail_risk_dimensions": {
     "liquidity_stress": 50.0,
-    "behavior_stress": 29.6,
+    "behavior_stress": 38.6,
     "expectation_shock": 50.0,
-    "leverage": 36.1,
+    "leverage": 64.5,
     "correlation": 50.0
   },
   "tail_risk_active_dims": [
@@ -1399,7 +1404,7 @@
   "tail_risk_missing_dims": [
     "correlation"
   ],
-  "behavior_state": "ACCUMULATION",
+  "behavior_state": "PANIC",
   "behavior_state_available": true,
   "behavior_state_bull_evidence": [
     "etf_inflow",
@@ -1407,28 +1412,26 @@
   ],
   "behavior_state_bear_evidence": [
     "fng_extreme_fear",
-    "cascade_elevated"
+    "cascade_high"
   ],
-  "regime_consensus": "ELEVATED",
+  "regime_consensus": "STRESSED",
   "regime_consensus_available": true,
-  "regime_consensus_severity": 55,
-  "regime_consensus_agreement": 0.5,
-  "regime_consensus_conflict": true,
-  "regime_consensus_conflict_sources": [
-    "behavior"
-  ],
+  "regime_consensus_severity": 85,
+  "regime_consensus_agreement": 1.0,
+  "regime_consensus_conflict": false,
+  "regime_consensus_conflict_sources": [],
   "regime_consensus_sources": [
     {
       "source": "regime",
-      "label": "STRESS",
-      "severity": 55,
-      "bucket": "ELEVATED"
+      "label": "CAPITULATION",
+      "severity": 85,
+      "bucket": "STRESSED"
     },
     {
       "source": "behavior",
-      "label": "ACCUMULATION",
-      "severity": 25,
-      "bucket": "BULLISH"
+      "label": "PANIC",
+      "severity": 85,
+      "bucket": "STRESSED"
     }
   ],
   "transmission_status": "TRANSMITTING",
@@ -1438,11 +1441,11 @@
   "transmission_confidence": 0.4,
   "transmission_liquidity_state": "NEUTRAL",
   "transmission_btc_state": "NEUTRAL",
-  "trend_strength_score": 24.8,
+  "trend_strength_score": 24.7,
   "trend_strength_available": true,
   "trend_strength_label": "BROKEN",
   "trend_strength_domains": {
-    "momentum": 0.308,
+    "momentum": 0.306,
     "alignment": 0.0,
     "structure": 0.5
   },
@@ -1460,7 +1463,7 @@
   "cont_era_stable_90d": null,
   "cont_era_stable_180d": null,
   "mo_available": true,
-  "mo_score": 69.2,
+  "mo_score": 69.4,
   "mo_bias": "BULLISH",
   "mo_regime_action": "FADE",
   "mo_bucket": "STRESS",
@@ -1474,17 +1477,17 @@
   "funding_bull_confirm": "bull",
   "funding_caveat": "era-stable read; redundant with price/vol (confirmation only, not scoring)",
   "flqd": {
-    "generated_at": "2026-12-03T19:15:12.597914+00:00",
-    "as_of": "2026-12-02",
+    "generated_at": "2026-12-04T19:15:24.362785+00:00",
+    "as_of": "2026-12-03",
     "model": "FLQD v2.0 measurement engine (C/FLQD_Framework_SFC_Methodology_v2)",
     "layers": {
-      "LA": 52.52,
-      "LT": 21.31,
+      "LA": 52.47,
+      "LT": 21.35,
       "CS": 41.51,
-      "FS": 23.68,
-      "PF": 31.13,
-      "CE": 19.88,
-      "QD": 21.19
+      "FS": 23.78,
+      "PF": 77.08,
+      "CE": 38.44,
+      "QD": 31.3
     },
     "coverage": {
       "LA": 1.0,
@@ -1495,22 +1498,22 @@
       "QD": 1.0
     },
     "interactions": {
-      "FLTI": 41.33,
-      "SFM": 12.92,
+      "FLTI": 41.27,
+      "SFM": 31.99,
       "VD": 0.45,
-      "SC": 40.56,
-      "RE": 41.38
+      "SC": 49.76,
+      "RE": 44.16
     },
     "regime_probs": {
-      "R0": 0.358,
-      "R1": 0.1796,
-      "R2": 0.1195,
-      "R3": 0.0291,
-      "R4": 0.1726,
-      "R5": 0.1412
+      "R0": 0.3564,
+      "R1": 0.2076,
+      "R2": 0.1246,
+      "R3": 0.0345,
+      "R4": 0.1403,
+      "R5": 0.1366
     },
     "regime_mode": "R0",
-    "entropy": 0.9,
+    "entropy": 0.9026,
     "circuit_breaker": false,
     "validation": {
       "n_eval": 133,
@@ -1522,15 +1525,15 @@
         "2024-12-31",
         "2026-10-22"
       ],
-      "sojourn_days": 10.17910447761194,
+      "sojourn_days": 10.194029850746269,
       "spearman_crisis_vs_fwdvol": [
         0.1773,
         0.0412
       ],
       "fwd20_by_mode": {
         "R0": {
-          "n": 767,
-          "fwd20_mean_pct": 3.14
+          "n": 768,
+          "fwd20_mean_pct": 3.09
         },
         "R1": {
           "n": 48,
@@ -1551,17 +1554,17 @@
       },
       "verdict": "FLQD stress probability does not beat price/vol baseline on Brier"
     },
-    "cache_age_hours": 1.0,
+    "cache_age_hours": 0.9,
     "stale": false
   },
   "structure": {
-    "generated_at": "2026-12-03T19:15:26.683518+00:00",
-    "as_of": "2026-12-02",
+    "generated_at": "2026-12-04T19:15:35.617444+00:00",
+    "as_of": "2026-12-03",
     "model": "SFC structure engine: price formation / financing quality / new demand",
     "indices": {
-      "PFS": 25.71,
-      "FQ": 95.32,
-      "NDS": 40.41
+      "PFS": 13.01,
+      "FQ": 95.61,
+      "NDS": 48.99
     },
     "coverage": {
       "PFS": 1.0,
@@ -1570,40 +1573,40 @@
     },
     "components": {
       "PFS": {
-        "impact_depth": 43.1,
-        "flow_stability": 1.5,
-        "close_strength": 18.0,
-        "volume_breadth": 39.7
+        "impact_depth": 37.3,
+        "flow_stability": 1.7,
+        "close_strength": 5.6,
+        "volume_breadth": 0.0
       },
       "FQ": {
-        "funding_level": 96.2,
-        "funding_stability": 98.1,
-        "basis_carry": 88.2,
-        "valuation_premium": 99.4
+        "funding_level": 96.0,
+        "funding_stability": 98.8,
+        "basis_carry": 88.6,
+        "valuation_premium": 99.8
       },
       "NDS": {
-        "etf_demand": 19.8,
-        "active_users": 69.3,
-        "usage": 4.7,
-        "chain_supply_growth": 76.0
+        "etf_demand": 11.6,
+        "active_users": 98.4,
+        "usage": 1.8,
+        "chain_supply_growth": 99.7
       }
     },
     "context": {
-      "basis_pct": 0.288,
-      "funding_bps": 0.4,
+      "basis_pct": 0.268,
+      "funding_bps": 0.25,
       "basis_source": "binance_quarterly",
       "funding_source": "bitmex+binance",
       "funding_splice_from": "2026-09-17"
     },
     "transition": {
-      "as_of": "2026-12-02",
-      "sfi": 59.6,
+      "as_of": "2026-12-03",
+      "sfi": 57.0,
       "deltas_20d": {
-        "PFS": -10.6,
-        "FQ": 11.8,
-        "NDS": -31.2
+        "PFS": -23.5,
+        "FQ": 12.1,
+        "NDS": 5.3
       },
-      "quadrant": "CARRY BID, THIN MARKET \u2014 funding cheap but price discovery weak",
+      "quadrant": "ABSORPTION RISK \u2014 new demand arriving into a thinning book",
       "lead_test": {
         "top_quintile_event_rate": 0.5,
         "base_rate": 0.231,
@@ -1616,15 +1619,15 @@
         },
         "spearman_change_vs_fwd20": {
           "dPFS": [
-            0.014,
-            0.431
+            0.015,
+            0.405
           ],
           "dFQ": [
             -0.032,
-            0.073
+            0.069
           ],
           "dNDS": [
-            0.108,
+            0.107,
             0.001
           ]
         }
@@ -1633,16 +1636,16 @@
     },
     "incremental_test": {
       "PFS": {
-        "auc_baseline": 0.3621,
-        "auc_with_index": 0.3493,
-        "delta_auc": -0.0128,
-        "perm_p": 0.945,
+        "auc_baseline": 0.3649,
+        "auc_with_index": 0.3499,
+        "delta_auc": -0.015,
+        "perm_p": 0.955,
         "n_oos": 180
       },
       "FQ": {
-        "auc_baseline": 0.3621,
-        "auc_with_index": 0.3035,
-        "delta_auc": -0.0585,
+        "auc_baseline": 0.3649,
+        "auc_with_index": 0.2978,
+        "delta_auc": -0.0672,
         "perm_p": 0.995,
         "n_oos": 180
       },
@@ -1652,11 +1655,11 @@
     },
     "framing": "structure reads are CHANGE DETECTORS: transition.sfi tracks deterioration speed, transition.quadrant names which layer moves first. Level indices alone are context.",
     "verdict": "no index adds reliable information over the price/vol baseline",
-    "cache_age_hours": 1.0,
+    "cache_age_hours": 0.9,
     "stale": false,
-    "html": "<div class=\"grid-3\" style=\"gap:14px\"><div><div style=\"font-size:9px;color:var(--text-3);letter-spacing:.06em;margin-bottom:6px\">STRUCTURAL READS (0-100, higher = healthier)</div><div class=\"info-row\"><span class=\"info-k\">Price formation</span><span class=\"info-v\" style=\"color:var(--red)\">26 <span style=\"font-size:9px;color:var(--text-3)\">\u25bc-10.6/20d</span></span></div><div class=\"prog-track\" style=\"margin:2px 0 8px\"><div class=\"prog-fill pf-red\" style=\"width:26%\"></div></div><div class=\"info-row\"><span class=\"info-k\">Financing quality</span><span class=\"info-v\" style=\"color:var(--green)\">95 <span style=\"font-size:9px;color:var(--text-3)\">\u25b2+11.8/20d</span></span></div><div class=\"prog-track\" style=\"margin:2px 0 8px\"><div class=\"prog-fill pf-green\" style=\"width:95%\"></div></div><div class=\"info-row\"><span class=\"info-k\">New demand</span><span class=\"info-v\" style=\"color:var(--amber)\">40 <span style=\"font-size:9px;color:var(--text-3)\">\u25bc-31.2/20d</span></span></div><div class=\"prog-track\" style=\"margin:2px 0 8px\"><div class=\"prog-fill pf-amber\" style=\"width:40%\"></div></div><div style=\"font-size:8px;color:var(--text-3);line-height:1.5\">Coverage PFS 100% \u00b7 FQ 100% \u00b7 NDS 100%</div></div><div><div style=\"font-size:9px;color:var(--text-3);letter-spacing:.06em;margin-bottom:6px\">SHIFT INTENSITY (SFI)</div><div style=\"font-size:26px;font-weight:600;color:var(--amber)\">60<span style=\"font-size:11px;color:var(--text-3)\"> /100</span></div><div style=\"font-size:10px;color:var(--text-2);margin:4px 0 8px;line-height:1.4\">CARRY BID, THIN MARKET \u2014 funding cheap but price discovery weak</div><div style=\"font-size:9px;color:var(--text-3);line-height:1.5\">Which layer moves first. Financing tightening + thinner book = early deleverage; new demand into a thin book = absorption risk.</div></div><div><div style=\"font-size:9px;color:var(--text-3);letter-spacing:.06em;margin-bottom:6px\">DOES A SHIFT LEAD STRESS?</div><div class=\"info-row\"><span class=\"info-k\">Top-quintile SFI</span><span class=\"info-v\">50% vs 23% base</span></div><div class=\"info-row\"><span class=\"info-k\">Lift</span><span class=\"info-v\">2.17\u00d7 \u00b7 n=8</span></div><div style=\"font-size:8px;color:var(--amber);line-height:1.5;margin-top:6px\">PFS alone: \u0394AUC -0.013, perm p=0.945. n=8 is too small \u2014 hypothesis, not signal.</div><div style=\"font-size:8px;color:var(--text-3);line-height:1.5;margin-top:8px\">as of 2026-12-02 \u00b7 display-only, not in SFC score</div></div></div>"
+    "html": "<div class=\"grid-3\" style=\"gap:14px\"><div><div style=\"font-size:9px;color:var(--text-3);letter-spacing:.06em;margin-bottom:6px\">STRUCTURAL READS (0-100, higher = healthier)</div><div class=\"info-row\"><span class=\"info-k\">Price formation</span><span class=\"info-v\" style=\"color:var(--red)\">13 <span style=\"font-size:9px;color:var(--text-3)\">\u25bc-23.5/20d</span></span></div><div class=\"prog-track\" style=\"margin:2px 0 8px\"><div class=\"prog-fill pf-red\" style=\"width:13%\"></div></div><div class=\"info-row\"><span class=\"info-k\">Financing quality</span><span class=\"info-v\" style=\"color:var(--green)\">96 <span style=\"font-size:9px;color:var(--text-3)\">\u25b2+12.1/20d</span></span></div><div class=\"prog-track\" style=\"margin:2px 0 8px\"><div class=\"prog-fill pf-green\" style=\"width:96%\"></div></div><div class=\"info-row\"><span class=\"info-k\">New demand</span><span class=\"info-v\" style=\"color:var(--amber)\">49 <span style=\"font-size:9px;color:var(--text-3)\">\u25b2+5.3/20d</span></span></div><div class=\"prog-track\" style=\"margin:2px 0 8px\"><div class=\"prog-fill pf-amber\" style=\"width:49%\"></div></div><div style=\"font-size:8px;color:var(--text-3);line-height:1.5\">Coverage PFS 100% \u00b7 FQ 100% \u00b7 NDS 100%</div></div><div><div style=\"font-size:9px;color:var(--text-3);letter-spacing:.06em;margin-bottom:6px\">SHIFT INTENSITY (SFI)</div><div style=\"font-size:26px;font-weight:600;color:var(--amber)\">57<span style=\"font-size:11px;color:var(--text-3)\"> /100</span></div><div style=\"font-size:10px;color:var(--text-2);margin:4px 0 8px;line-height:1.4\">ABSORPTION RISK \u2014 new demand arriving into a thinning book</div><div style=\"font-size:9px;color:var(--text-3);line-height:1.5\">Which layer moves first. Financing tightening + thinner book = early deleverage; new demand into a thin book = absorption risk.</div></div><div><div style=\"font-size:9px;color:var(--text-3);letter-spacing:.06em;margin-bottom:6px\">DOES A SHIFT LEAD STRESS?</div><div class=\"info-row\"><span class=\"info-k\">Top-quintile SFI</span><span class=\"info-v\">50% vs 23% base</span></div><div class=\"info-row\"><span class=\"info-k\">Lift</span><span class=\"info-v\">2.17\u00d7 \u00b7 n=8</span></div><div style=\"font-size:8px;color:var(--amber);line-height:1.5;margin-top:6px\">PFS alone: \u0394AUC -0.015, perm p=0.955. n=8 is too small \u2014 hypothesis, not signal.</div><div style=\"font-size:8px;color:var(--text-3);line-height:1.5;margin-top:8px\">as of 2026-12-03 \u00b7 display-only, not in SFC score</div></div></div>"
   },
-  "structure_html": "<div class=\"grid-3\" style=\"gap:14px\"><div><div style=\"font-size:9px;color:var(--text-3);letter-spacing:.06em;margin-bottom:6px\">STRUCTURAL READS (0-100, higher = healthier)</div><div class=\"info-row\"><span class=\"info-k\">Price formation</span><span class=\"info-v\" style=\"color:var(--red)\">26 <span style=\"font-size:9px;color:var(--text-3)\">\u25bc-10.6/20d</span></span></div><div class=\"prog-track\" style=\"margin:2px 0 8px\"><div class=\"prog-fill pf-red\" style=\"width:26%\"></div></div><div class=\"info-row\"><span class=\"info-k\">Financing quality</span><span class=\"info-v\" style=\"color:var(--green)\">95 <span style=\"font-size:9px;color:var(--text-3)\">\u25b2+11.8/20d</span></span></div><div class=\"prog-track\" style=\"margin:2px 0 8px\"><div class=\"prog-fill pf-green\" style=\"width:95%\"></div></div><div class=\"info-row\"><span class=\"info-k\">New demand</span><span class=\"info-v\" style=\"color:var(--amber)\">40 <span style=\"font-size:9px;color:var(--text-3)\">\u25bc-31.2/20d</span></span></div><div class=\"prog-track\" style=\"margin:2px 0 8px\"><div class=\"prog-fill pf-amber\" style=\"width:40%\"></div></div><div style=\"font-size:8px;color:var(--text-3);line-height:1.5\">Coverage PFS 100% \u00b7 FQ 100% \u00b7 NDS 100%</div></div><div><div style=\"font-size:9px;color:var(--text-3);letter-spacing:.06em;margin-bottom:6px\">SHIFT INTENSITY (SFI)</div><div style=\"font-size:26px;font-weight:600;color:var(--amber)\">60<span style=\"font-size:11px;color:var(--text-3)\"> /100</span></div><div style=\"font-size:10px;color:var(--text-2);margin:4px 0 8px;line-height:1.4\">CARRY BID, THIN MARKET \u2014 funding cheap but price discovery weak</div><div style=\"font-size:9px;color:var(--text-3);line-height:1.5\">Which layer moves first. Financing tightening + thinner book = early deleverage; new demand into a thin book = absorption risk.</div></div><div><div style=\"font-size:9px;color:var(--text-3);letter-spacing:.06em;margin-bottom:6px\">DOES A SHIFT LEAD STRESS?</div><div class=\"info-row\"><span class=\"info-k\">Top-quintile SFI</span><span class=\"info-v\">50% vs 23% base</span></div><div class=\"info-row\"><span class=\"info-k\">Lift</span><span class=\"info-v\">2.17\u00d7 \u00b7 n=8</span></div><div style=\"font-size:8px;color:var(--amber);line-height:1.5;margin-top:6px\">PFS alone: \u0394AUC -0.013, perm p=0.945. n=8 is too small \u2014 hypothesis, not signal.</div><div style=\"font-size:8px;color:var(--text-3);line-height:1.5;margin-top:8px\">as of 2026-12-02 \u00b7 display-only, not in SFC score</div></div></div>",
+  "structure_html": "<div class=\"grid-3\" style=\"gap:14px\"><div><div style=\"font-size:9px;color:var(--text-3);letter-spacing:.06em;margin-bottom:6px\">STRUCTURAL READS (0-100, higher = healthier)</div><div class=\"info-row\"><span class=\"info-k\">Price formation</span><span class=\"info-v\" style=\"color:var(--red)\">13 <span style=\"font-size:9px;color:var(--text-3)\">\u25bc-23.5/20d</span></span></div><div class=\"prog-track\" style=\"margin:2px 0 8px\"><div class=\"prog-fill pf-red\" style=\"width:13%\"></div></div><div class=\"info-row\"><span class=\"info-k\">Financing quality</span><span class=\"info-v\" style=\"color:var(--green)\">96 <span style=\"font-size:9px;color:var(--text-3)\">\u25b2+12.1/20d</span></span></div><div class=\"prog-track\" style=\"margin:2px 0 8px\"><div class=\"prog-fill pf-green\" style=\"width:96%\"></div></div><div class=\"info-row\"><span class=\"info-k\">New demand</span><span class=\"info-v\" style=\"color:var(--amber)\">49 <span style=\"font-size:9px;color:var(--text-3)\">\u25b2+5.3/20d</span></span></div><div class=\"prog-track\" style=\"margin:2px 0 8px\"><div class=\"prog-fill pf-amber\" style=\"width:49%\"></div></div><div style=\"font-size:8px;color:var(--text-3);line-height:1.5\">Coverage PFS 100% \u00b7 FQ 100% \u00b7 NDS 100%</div></div><div><div style=\"font-size:9px;color:var(--text-3);letter-spacing:.06em;margin-bottom:6px\">SHIFT INTENSITY (SFI)</div><div style=\"font-size:26px;font-weight:600;color:var(--amber)\">57<span style=\"font-size:11px;color:var(--text-3)\"> /100</span></div><div style=\"font-size:10px;color:var(--text-2);margin:4px 0 8px;line-height:1.4\">ABSORPTION RISK \u2014 new demand arriving into a thinning book</div><div style=\"font-size:9px;color:var(--text-3);line-height:1.5\">Which layer moves first. Financing tightening + thinner book = early deleverage; new demand into a thin book = absorption risk.</div></div><div><div style=\"font-size:9px;color:var(--text-3);letter-spacing:.06em;margin-bottom:6px\">DOES A SHIFT LEAD STRESS?</div><div class=\"info-row\"><span class=\"info-k\">Top-quintile SFI</span><span class=\"info-v\">50% vs 23% base</span></div><div class=\"info-row\"><span class=\"info-k\">Lift</span><span class=\"info-v\">2.17\u00d7 \u00b7 n=8</span></div><div style=\"font-size:8px;color:var(--amber);line-height:1.5;margin-top:6px\">PFS alone: \u0394AUC -0.015, perm p=0.955. n=8 is too small \u2014 hypothesis, not signal.</div><div style=\"font-size:8px;color:var(--text-3);line-height:1.5;margin-top:8px\">as of 2026-12-03 \u00b7 display-only, not in SFC score</div></div></div>",
   "data_health": {
     "health": "broken",
     "counts": {
@@ -1671,15 +1674,15 @@
       "Futures basis (Binance quarterly vs spot) \u2014 exchange proxy for CME: gap \u2014 1 recent missing day(s) in the last 7d: 2026-11-30"
     ],
     "live_price": {
-      "data_json_btc": 49165.48,
-      "feed_btc": 49372.63,
-      "divergence_pct": -0.42,
-      "feed_age_s": 0,
+      "data_json_btc": 48548.05,
+      "feed_btc": 48538.08,
+      "divergence_pct": 0.02,
+      "feed_age_s": 1,
       "status": "ok",
       "note": "",
-      "data_json_age_min": 8.0
+      "data_json_age_min": 8.1
     },
-    "generated_at": "2026-12-04T19:04:10.129469+00:00"
+    "generated_at": "2026-12-04T20:12:21.055143+00:00"
   },
   "data_health_html": "",
   "calibration_walkforward": {
@@ -1711,7 +1714,7 @@
       "horizon": "7d",
       "inputs": [
         "flqd:R0=risk-on",
-        "transition_risk=0.43"
+        "transition_risk=0.00"
       ],
       "status": "derived_unvalidated",
       "score_weight": 0
@@ -1728,8 +1731,8 @@
     "risk_permission": {
       "value": "no_new_risk",
       "inputs": [
-        "zone=HIGH",
-        "cascade_risk=0.388"
+        "zone=CRITICAL",
+        "cascade_risk=0.984"
       ],
       "status": "derived_unvalidated",
       "score_weight": 0
@@ -1737,7 +1740,7 @@
     "note": "Contract objects only: they re-publish existing validated outputs and carry zero weight in the composite. Direction has no demonstrated edge (walk-forward: calibration loses to climatology)."
   },
   "cross_asset": {
-    "generated_at": "2026-12-04T19:02:17.833094Z",
+    "generated_at": "2026-12-04T20:10:25.052818Z",
     "ml_pt_status": "NEUTRAL_CHOP",
     "policy_trap": "BOXED_IN_HAWKISH",
     "yield_oas_regime": "RISK_OFF_RATES_UP",
@@ -1757,14 +1760,14 @@
         "gate": 2,
         "name": "Leverage Flush",
         "pass": false,
-        "detail": "OI 122,213 BTC vs puncak 90D 122,213 (+0.0%); funding 3D mean +0.0052%/8h",
+        "detail": "OI 122,213 BTC vs puncak 90D 122,213 (+0.0%); funding 3D mean +0.0040%/8h",
         "fail_reason": "OI belum ter-flush \u2264 -15% dari puncak 90D atau funding masih positif"
       },
       {
         "gate": 3,
         "name": "Spot Absorption",
         "pass": true,
-        "detail": "harga 7D min 58,935 vs 7D sebelumnya 58,952; CVD min -372,728,996 vs -491,638,553 (USD kumulatif 14D)",
+        "detail": "harga 7D min 52,853 vs 7D sebelumnya 58,952; CVD min -298,191,009 vs -417,100,565 (USD kumulatif 14D)",
         "fail_reason": null
       },
       {
@@ -1789,5 +1792,5 @@
     "scoring_impact": "NONE (context/display only)",
     "validation": "Ambang gerbang ditetapkan tangan dari definisi dokumen dan BELUM walk-forward validated. Jangan dipakai sebagai klaim prediktif sampai diuji pada riwayat (HY OAS 1997+, ETF 2024+, OI/CVD 2026+)."
   },
-  "cross_asset_html": "<div class=\"grid-3\" style=\"gap:14px\"><div><div style=\"font-size:9px;color:var(--text-3);letter-spacing:.06em;margin-bottom:6px\">MACRO REGIME GATE</div><div style=\"font-size:19px;font-weight:600;color:var(--amber)\">NEUTRAL_CHOP</div><div style=\"font-size:9px;color:var(--text-3);line-height:1.5;margin-top:6px\">policy trap: BOXED_IN_HAWKISH \u00b7 yield/OAS: RISK_OFF_RATES_UP</div><div style=\"font-size:9px;color:var(--text-3);line-height:1.5;margin-top:6px\">AI credit (ACBI): <span style=\"color:var(--text-2)\">UNAVAILABLE</span> \u2014 needs CDS / 144A bond data, not available free</div></div><div><div style=\"font-size:9px;color:var(--text-3);letter-spacing:.06em;margin-bottom:6px\">BOTTOM GATES \u00b7 1/4</div><div class=\"info-row\"><span class=\"info-k\">Gate 1 \u00b7 ETF Exhaustion</span><span class=\"info-v\" style=\"color:var(--red)\">FAIL</span></div><div style=\"font-size:9px;color:var(--text-3);line-height:1.45;margin:0 0 6px\">15D net flow -5.17B USD (~-86,502 BTC); IBIT \u22650 pada 1/5 hari terakhir (-327.2M, -410.0M, -398.4M, +221.5M, -420.4M)</div><div class=\"info-row\"><span class=\"info-k\">Gate 2 \u00b7 Leverage Flush</span><span class=\"info-v\" style=\"color:var(--red)\">FAIL</span></div><div style=\"font-size:9px;color:var(--text-3);line-height:1.45;margin:0 0 6px\">OI 122,213 BTC vs puncak 90D 122,213 (+0.0%); funding 3D mean +0.0052%/8h</div><div class=\"info-row\"><span class=\"info-k\">Gate 3 \u00b7 Spot Absorption</span><span class=\"info-v\" style=\"color:var(--green)\">PASS</span></div><div style=\"font-size:9px;color:var(--text-3);line-height:1.45;margin:0 0 6px\">harga 7D min 58,935 vs 7D sebelumnya 58,952; CVD min -372,728,996 vs -491,638,553 (USD kumulatif 14D)</div><div class=\"info-row\"><span class=\"info-k\">Gate 4 \u00b7 Structure Reclaim</span><span class=\"info-v\" style=\"color:var(--red)\">FAIL</span></div><div style=\"font-size:9px;color:var(--text-3);line-height:1.45;margin:0 0 6px\">harga 59,720 vs 200W SMA 68,201 (-12.4%)</div></div><div><div style=\"font-size:9px;color:var(--text-3);letter-spacing:.06em;margin-bottom:6px\">ALLOCATION RULE (display)</div><div style=\"font-size:11px;color:var(--text-2);line-height:1.5\">DEFENSIVE_CORE</div><div class=\"info-row\"><span class=\"info-k\">Cash-like</span><span class=\"info-v\">60%\u201380%</span></div><div class=\"info-row\"><span class=\"info-k\">Tactical rental</span><span class=\"info-v\">20%\u201340%</span></div><div style=\"font-size:8px;color:var(--text-3);line-height:1.5;margin-top:8px\">Context only \u2014 not in SFC score. Gate thresholds are hand-set and not walk-forward validated; historical test: macro lock \u22126.6pp fwd 30d (supported), ETF gate +6.1pp (supported), 200W-SMA gate \u22127.4pp (state descriptor, not a buy trigger).</div></div></div>"
+  "cross_asset_html": "<div class=\"grid-3\" style=\"gap:14px\"><div><div style=\"font-size:9px;color:var(--text-3);letter-spacing:.06em;margin-bottom:6px\">MACRO REGIME GATE</div><div style=\"font-size:19px;font-weight:600;color:var(--amber)\">NEUTRAL_CHOP</div><div style=\"font-size:9px;color:var(--text-3);line-height:1.5;margin-top:6px\">policy trap: BOXED_IN_HAWKISH \u00b7 yield/OAS: RISK_OFF_RATES_UP</div><div style=\"font-size:9px;color:var(--text-3);line-height:1.5;margin-top:6px\">AI credit (ACBI): <span style=\"color:var(--text-2)\">UNAVAILABLE</span> \u2014 needs CDS / 144A bond data, not available free</div></div><div><div style=\"font-size:9px;color:var(--text-3);letter-spacing:.06em;margin-bottom:6px\">BOTTOM GATES \u00b7 1/4</div><div class=\"info-row\"><span class=\"info-k\">Gate 1 \u00b7 ETF Exhaustion</span><span class=\"info-v\" style=\"color:var(--red)\">FAIL</span></div><div style=\"font-size:9px;color:var(--text-3);line-height:1.45;margin:0 0 6px\">15D net flow -5.17B USD (~-86,502 BTC); IBIT \u22650 pada 1/5 hari terakhir (-327.2M, -410.0M, -398.4M, +221.5M, -420.4M)</div><div class=\"info-row\"><span class=\"info-k\">Gate 2 \u00b7 Leverage Flush</span><span class=\"info-v\" style=\"color:var(--red)\">FAIL</span></div><div style=\"font-size:9px;color:var(--text-3);line-height:1.45;margin:0 0 6px\">OI 122,213 BTC vs puncak 90D 122,213 (+0.0%); funding 3D mean +0.0040%/8h</div><div class=\"info-row\"><span class=\"info-k\">Gate 3 \u00b7 Spot Absorption</span><span class=\"info-v\" style=\"color:var(--green)\">PASS</span></div><div style=\"font-size:9px;color:var(--text-3);line-height:1.45;margin:0 0 6px\">harga 7D min 52,853 vs 7D sebelumnya 58,952; CVD min -298,191,009 vs -417,100,565 (USD kumulatif 14D)</div><div class=\"info-row\"><span class=\"info-k\">Gate 4 \u00b7 Structure Reclaim</span><span class=\"info-v\" style=\"color:var(--red)\">FAIL</span></div><div style=\"font-size:9px;color:var(--text-3);line-height:1.45;margin:0 0 6px\">harga 59,720 vs 200W SMA 68,201 (-12.4%)</div></div><div><div style=\"font-size:9px;color:var(--text-3);letter-spacing:.06em;margin-bottom:6px\">ALLOCATION RULE (display)</div><div style=\"font-size:11px;color:var(--text-2);line-height:1.5\">DEFENSIVE_CORE</div><div class=\"info-row\"><span class=\"info-k\">Cash-like</span><span class=\"info-v\">60%\u201380%</span></div><div class=\"info-row\"><span class=\"info-k\">Tactical rental</span><span class=\"info-v\">20%\u201340%</span></div><div style=\"font-size:8px;color:var(--text-3);line-height:1.5;margin-top:8px\">Context only \u2014 not in SFC score. Gate thresholds are hand-set and not walk-forward validated; historical test: macro lock \u22126.6pp fwd 30d (supported), ETF gate +6.1pp (supported), 200W-SMA gate \u22127.4pp (state descriptor, not a buy trigger).</div></div></div>"
 }
