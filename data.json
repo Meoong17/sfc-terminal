@@ -1,7 +1,7 @@
 {
-  "ts": "2026-12-11T07:27:30.951013+00:00",
+  "ts": "2026-12-11T08:33:12.598285+00:00",
   "model_version": "4.0.0",
-  "btc": 46895.61,
+  "btc": 46648.38,
   "btc_price_history": [
     {
       "t": 1789948800000,
@@ -244,96 +244,96 @@
       "btc": 50433.05
     }
   ],
-  "btc_24h": -3.568,
-  "btc_mcap": 942741197185.4155,
+  "btc_24h": -3.294,
+  "btc_mcap": 937967156542.0493,
   "fng": 4,
   "fng_cls": "Extreme Fear",
   "dom": 55.2,
-  "dvol": 58.97,
+  "dvol": 58.96,
   "dvol_is_fallback": false,
-  "sfc_base": 49.77587542075233,
-  "sfc_effective": 49.77587542075233,
-  "news_stress": 2.1,
+  "sfc_base": 50.38412387352731,
+  "sfc_effective": 50.38412387352731,
+  "news_stress": 6.3,
   "news_headlines": [
+    "\ud83d\udd34[Rt][Google:BTC] Bitcoin Below $47,000 as Fed Rate Hike Sends Risk Assets Tumbling - WSJ",
     "\ud83d\udd34[Ft][CNBC] U.S. House advances resolution to halt Iran war as government shutdown loom",
     "\ud83d\udd34[Rt][NewsBTC] Bitcoin Transfers to Binance Reveal Where Traders Turn During a Crash",
     "\ud83d\udd34[Rt][BeInCrypto] Cramer's Margin Warning Extends to Bitcoin as Leverage Meets a Hiking Fed",
     "\u26aa[Rt][CoinTelegrap] Tezos co-founder pitches emergency \u2018rescue keys\u2019 in post-quantum upgrade",
-    "\u26aa[Rt][CoinTelegrap] Here\u2019s what happened in crypto today",
-    "\u26aa[Lt][Investing.co] Morning Bid: AI, AI, AI... so who pays for it?",
-    "\ud83d\udfe2[Lt][Investing.co] Australia PM to meet AI CEOs as cyberattack surge threatens economy",
-    "\u26aa[Lt][Investing.co] Stocks dive on AI financing worries, boosting bonds and dollar"
+    "\u26aa[Lt][Investing.co] Dollar reigns supreme as investors sour on AI trade",
+    "\u26aa[Lt][Investing.co] Factbox-Job cuts mount at Australian companies in 2026",
+    "\u26aa[Lt][Investing.co] Analysis-The days of BOJ\u2019s \u2019magic\u2019 guidance for markets may be numbered"
   ],
-  "news_sentiment": 0.0,
+  "news_sentiment": -0.139,
   "news_stats": {
-    "total_articles": 33,
+    "total_articles": 36,
     "sources_hit": 10,
-    "stress_raw": 2.1,
-    "stress_capped": 2.1
+    "stress_raw": 6.3,
+    "stress_capped": 6.3
   },
   "m2_yoy": 5.89,
   "liq_mod": 0.0,
-  "liq_total_24h": 59826429.989999995,
-  "liq_long_vol": 224997.23,
-  "liq_short_vol": 59601432.76,
-  "zone": "ELEVATED",
-  "floor_buffer": 14006,
-  "floor_total": 32889,
+  "liq_total_24h": 122110142.0,
+  "liq_long_vol": 55164453.37,
+  "liq_short_vol": 66945688.63,
+  "zone": "HIGH",
+  "floor_buffer": 14102,
+  "floor_total": 32546,
   "regime": "STRESS",
   "regime_zone_divergence": false,
   "regime_zone_divergence_note": null,
-  "regime_prob": 0.496,
-  "transition_risk": 0.445,
+  "regime_prob": 0.528,
+  "transition_risk": 0.448,
   "dxy": 105.31,
   "pc_oi": 0.79,
-  "pc_vol": 1.25,
-  "dv_sfc": 0.299,
+  "pc_vol": 1.23,
+  "dv_sfc": 0.302,
   "phi": 1.0,
-  "state": "NORMAL OSCILLATION",
-  "signal": "Standard allocation",
+  "state": "STRUCTURAL DECAY",
+  "signal": "REDUCE LEVERAGE",
   "factors": {
-    "Lt": 0.3334590007201591,
-    "St": -0.8120780614982909,
+    "Lt": 0.33547284830696367,
+    "St": -0.8117440629712148,
     "Rt": -3.0,
-    "Ft": -0.46808536148881585,
+    "Ft": -0.4669529166424151,
     "Sc": -0.5652537861727716
   },
   "ath": 126080,
   "ath_date": "2025-10-06T10:57:42.000Z",
-  "rsi_14": 40.16,
+  "rsi_14": 40.08,
   "rsi_regime": "NEUTRAL",
   "sopr_proxy": 0.9551,
   "sopr_signal": "CAPITULATION",
   "sopr_score": 0.8,
-  "cascade_risk": 0.161,
-  "liq_density": 0.162,
-  "liq_pressure": "SHORT_SQUEEZE",
-  "composite_confidence": 0.171,
+  "cascade_risk": 0.035,
+  "liq_density": 0.361,
+  "liq_pressure": "BALANCED",
+  "composite_confidence": 0.18,
   "confidence_components": {
-    "method_agree": 0.153,
-    "low_stress_boost": 0.0402,
+    "method_agree": 0.154,
+    "low_stress_boost": 0.0397,
     "rsi": 0.03,
     "sopr": -0.05,
     "dvol": 0.0,
     "macro_penalty": 0.18,
     "macro_confidence": 0.183,
-    "execution_risk": 0.064,
-    "cascade_risk_raw": 0.161,
-    "funding_imbalance": 0.0,
+    "execution_risk": 0.014,
+    "cascade_risk_raw": 0.035,
+    "funding_imbalance": 0.001,
     "squeeze_magnitude": 0.0,
-    "cascade_penalty": -0.064,
+    "cascade_penalty": -0.014,
     "fear_penalty": -0.06,
     "news_penalty": -0.0,
     "vol_penalty": -0.0,
     "transition_penalty": -0.0
   },
   "m1_klr": 37.1,
-  "m2_logit": 59.6,
+  "m2_logit": 59.5,
   "m3_bayes": 14.8,
   "m4_ewc": 33.8,
-  "m5_qreg": 62.6,
+  "m5_qreg": 62.5,
   "m6_regime_score": 55.5,
-  "method_agreement": 0.153,
+  "method_agreement": 0.154,
   "m7_fisher": 0.2,
   "m7_detail": {
     "real_rate": 0.15,
@@ -356,8 +356,8 @@
   },
   "m11_var": 0.25,
   "m11_detail": {
-    "var_95": -0.207,
-    "es_95": -0.2225
+    "var_95": -0.2082,
+    "es_95": -0.2245
   },
   "m12_jump": 0.15,
   "m12_detail": {
@@ -366,30 +366,30 @@
   },
   "m13_funding": 0.15,
   "m13_detail": {
-    "funding_rate": -2.4e-05,
-    "accel": -0.0
+    "funding_rate": -6.6e-05,
+    "accel": -4.8e-05
   },
   "m14_skew": 0.8,
   "m14_detail": {
-    "skew": 0.3939,
-    "put_iv": 97.8,
-    "call_iv": 70.81
+    "skew": 0.3731,
+    "put_iv": 88.09,
+    "call_iv": 63.03
   },
   "m15_concentration": 0.1,
   "m15_detail": {
-    "hhi": 0.0047,
-    "top3_share": 0.047
+    "hhi": 0.0053,
+    "top3_share": 0.05
   },
   "m16_regime_ml": 0.45,
   "m16_detail": {
     "p_crisis": 0.45,
-    "recent_mean": -0.0006,
-    "recent_std": 0.1355
+    "recent_mean": -0.0007,
+    "recent_std": 0.1357
   },
   "m17_granger": 0.1,
   "m17_detail": {
     "corr": -0.291,
-    "lag_corr": 0.065
+    "lag_corr": 0.064
   },
   "m18_entropy": 0.75,
   "m18_detail": {
@@ -404,17 +404,17 @@
   "new_methods_active": 6,
   "new_methods_avg": 0.399,
   "inst_methods_active": 11,
-  "inst_methods_avg": 0.355,
+  "inst_methods_avg": 0.466,
   "sc_methods_active": 5,
   "total_methods_active": 37,
-  "m20_obi": 0.25,
+  "m20_obi": 0.75,
   "m20_detail": {
     "obi_change": "SELL_SURGE",
-    "obi_delta": -0.5659,
-    "obi": -0.2707,
-    "obi_norm": 0.3647,
-    "bid_vol": 1.44,
-    "ask_vol": 2.51
+    "obi_delta": -0.7348,
+    "obi": -0.9277,
+    "obi_norm": 0.0362,
+    "bid_vol": 0.23,
+    "ask_vol": 6.01
   },
   "m21_trade_flow": 0.3,
   "m21_detail": {
@@ -427,27 +427,27 @@
   "m22_spread": 0.25,
   "m22_detail": {
     "spread_bps": 0.0021,
-    "range_bps": 517.36,
-    "bid": 46899.99,
-    "ask": 46900.0,
-    "mid": 46900.0,
+    "range_bps": 559.87,
+    "bid": 46652.91,
+    "ask": 46652.92,
+    "mid": 46653.67,
     "spread_change": "STABLE",
-    "spread_delta": 0.0
+    "spread_delta": -0.0001
   },
   "m23_liquidity": null,
   "m23_detail": null,
   "m24_cape": 0.1,
   "m24_detail": {
-    "cape": 0.6368,
-    "current_price": 46827.87,
-    "sma_1y_realized": 73531.2
+    "cape": 0.6336,
+    "current_price": 46590.79,
+    "sma_1y_realized": 73530.55
   },
   "m25_minsky": 0.15,
   "m25_detail": {
-    "funding_rate": -0.0001,
-    "funding_8h": -2.629e-05,
-    "accel": 0.000128,
-    "oi_futures": 1733918550,
+    "funding_rate": -0.000468,
+    "funding_8h": -0.00010347,
+    "accel": -0.000119,
+    "oi_futures": 1651695960,
     "minsky_stage": "NORMAL"
   },
   "m26_kahneman": 0.325,
@@ -455,17 +455,17 @@
     "loss_aversion": 0.55,
     "anchoring": 0.15,
     "fear": 0.2,
-    "realized_price": 57651.66,
+    "realized_price": 57643.76,
     "ath": 126080.0,
-    "pl_pct": -18.66
+    "pl_pct": -19.07
   },
   "m27_taleb": 0.782,
   "m27_detail": {
-    "dvol": 85.14,
-    "skewness": -1.0679,
+    "dvol": 81.12,
+    "skewness": -1.0626,
     "max_drawdown": 0.503,
-    "vol_7d_ann": 1.0261,
-    "vol_90d_ann": 0.8514,
+    "vol_7d_ann": 1.0329,
+    "vol_90d_ann": 0.8112,
     "term": "1W>3M",
     "tail_danger": "CRITICAL"
   },
@@ -481,27 +481,27 @@
     "debt_gdp_ratio": 1.212,
     "crisis_risk": "HIGH"
   },
-  "m30_rajan": 0.35,
+  "m30_rajan": 0.25,
   "m30_detail": {
-    "fsi_score": 0.35,
+    "fsi_score": 0.25,
     "components": {
       "credit_growth": 5.89,
-      "asset_vol": 81.28,
+      "asset_vol": 75.77,
       "yield_curve": 0.14,
       "hy_spread": 3.6,
-      "top3_concentration": 0.047,
+      "top3_concentration": 0.05,
       "fng": 5
     },
     "stability": "NORMAL"
   },
   "m31_altman": 0.3,
   "m31_detail": {
-    "z_score": 4.553,
+    "z_score": 4.554,
     "x1_liquidity": 0.0,
     "x2_network": 0.0,
-    "x3_efficiency": 0.67,
-    "x4_oi_ratio": 0.561,
-    "x5_turnover": 6.56,
+    "x3_efficiency": 0.666,
+    "x4_oi_ratio": 0.535,
+    "x5_turnover": 6.588,
     "zone": "SAFE"
   },
   "m76_supply_growth": 0.103,
@@ -512,11 +512,11 @@
     "mcap_30d_ago": 254954926334.0,
     "status": "ok"
   },
-  "m77_ssr": 0.681,
+  "m77_ssr": 0.683,
   "m77_detail": {
-    "ssr": 3.83,
+    "ssr": 3.81,
     "stablecoin_mcap": 246263816299.0,
-    "btc_mcap": 942741197185.0,
+    "btc_mcap": 937967156542.0,
     "label": "HIGH_BUYING_POWER",
     "status": "ok"
   },
@@ -539,9 +539,9 @@
   },
   "m80_dominance": 0.95,
   "m80_detail": {
-    "dominance_pct": 14.42,
+    "dominance_pct": 14.49,
     "stablecoin_mcap": 246263816299.0,
-    "total_crypto_mcap": 1707614978621.0,
+    "total_crypto_mcap": 1700086582182.0,
     "dom_change_30d": -0.51,
     "trend": "FALLING",
     "status": "ok"
@@ -600,16 +600,16 @@
   },
   "micro_trend_score": 0.333,
   "micro_deteriorating": true,
-  "m32_qlstm": 0.0073,
+  "m32_qlstm": 0.0075,
   "m32_active": true,
   "m32_adjustment_pp": 0,
-  "m32_adjustment_display_pp": -2.4521,
+  "m32_adjustment_display_pp": -2.4819,
   "m32_note": "QLSTM nudge disabled 2026-11-27: production checkpoint was trained on a circular target (val_loss 8e-08); display-only until retrained + walk-forward validated",
-  "m32_garch_residual": 45.0816,
-  "m32_garch_volatility": 0.7541,
-  "m32_hybrid_pred": 45.8159,
+  "m32_garch_residual": 45.0813,
+  "m32_garch_volatility": 0.7311,
+  "m32_hybrid_pred": 45.8274,
   "m32_proadapt_weight": 0.5,
-  "m32_proadapt_final": 45.8159,
+  "m32_proadapt_final": 45.8274,
   "m32_mamba": null,
   "m32_mamba_active": false,
   "m32_mamba_short": null,
@@ -711,24 +711,24 @@
   "etf_methods_active": 2,
   "m81_etf_flow": 0.85,
   "m81_detail": {
-    "m81_avg_flow_5d_btc": -4953.6,
-    "m81_latest_flow_btc": 4563.3,
+    "m81_avg_flow_5d_btc": -4979.8,
+    "m81_latest_flow_btc": 4587.5,
     "m81_flow_trend": "OUTFLOW",
-    "m82_cumulative_btc": 1059438.2,
+    "m82_cumulative_btc": 1065053.1,
     "m82_cumulative_usd": 49683000000,
-    "m82_trend_20d_btc": 35820.0,
+    "m82_trend_20d_btc": 36009.8,
     "flows_count": 745,
     "recent_days": 5,
     "status": "ok"
   },
   "m82_etf_holdings": 0.25,
   "m82_detail": {
-    "m81_avg_flow_5d_btc": -4953.6,
-    "m81_latest_flow_btc": 4563.3,
+    "m81_avg_flow_5d_btc": -4979.8,
+    "m81_latest_flow_btc": 4587.5,
     "m81_flow_trend": "OUTFLOW",
-    "m82_cumulative_btc": 1059438.2,
+    "m82_cumulative_btc": 1065053.1,
     "m82_cumulative_usd": 49683000000,
-    "m82_trend_20d_btc": 35820.0,
+    "m82_trend_20d_btc": 36009.8,
     "flows_count": 745,
     "recent_days": 5,
     "status": "ok"
@@ -754,12 +754,12 @@
   "m85_detail": {
     "regime": "FISCAL_STIMULUS"
   },
-  "dxy_btc_corr": -0.048,
+  "dxy_btc_corr": -0.055,
   "dxy_gate_regime": "MIXED",
   "xai_top_features": null,
-  "ml_ensemble_score": 0.363,
-  "ml_ensemble_confidence": 0.274,
-  "ml_ensemble_msg": "ML=0.363 (CALM)",
+  "ml_ensemble_score": 0.404,
+  "ml_ensemble_confidence": 0.191,
+  "ml_ensemble_msg": "ML=0.404 (CALM)",
   "ml_accuracy": 0.4811,
   "ml_total_labeled": 1883,
   "ml_correct": 906,
@@ -922,7 +922,7 @@
   "reflexivity_divergence_detail": {
     "status": "ok",
     "experimental": true,
-    "price_roc": 0.0043,
+    "price_roc": -0.005,
     "leverage_roc": 0.0,
     "mvrv_gap_now": -0.0199,
     "mvrv_gap_widening": 0.0,
@@ -935,7 +935,7 @@
     "regime": "NO_DIVERGENCE",
     "flow_direction_score": -0.204,
     "price_direction": -1,
-    "btc_24h": -3.568,
+    "btc_24h": -3.294,
     "components_used": [
       "etf_flow",
       "whale_pressure",
@@ -996,34 +996,34 @@
     },
     "SLI": {
       "recommended_weights": {
-        "dominance": 0.2068,
-        "exchange_flow": 0.0288,
-        "growth_divergence": 0.2068,
-        "reserve_ratio": 0.4137,
-        "ssr": 0.0863,
-        "supply_growth": 0.0384,
-        "velocity": 0.0192
+        "dominance": 0.2041,
+        "exchange_flow": 0.0306,
+        "growth_divergence": 0.2041,
+        "reserve_ratio": 0.4083,
+        "ssr": 0.0917,
+        "supply_growth": 0.0408,
+        "velocity": 0.0204
       },
       "detail": {
         "status": "ok",
         "points_used": 180,
         "avg_abs_correlation": {
           "dominance": 0.0,
-          "exchange_flow": 0.907,
+          "exchange_flow": 0.9,
           "growth_divergence": 0.0,
           "reserve_ratio": 0.0,
-          "ssr": 0.722,
-          "supply_growth": 0.907,
-          "velocity": 0.907
+          "ssr": 0.7,
+          "supply_growth": 0.9,
+          "velocity": 0.9
         },
         "independence_score": {
           "dominance": 1.0,
-          "exchange_flow": 0.093,
+          "exchange_flow": 0.1,
           "growth_divergence": 1.0,
           "reserve_ratio": 1.0,
-          "ssr": 0.278,
-          "supply_growth": 0.093,
-          "velocity": 0.093
+          "ssr": 0.3,
+          "supply_growth": 0.1,
+          "velocity": 0.1
         },
         "original_weights": {
           "dominance": 0.1,
@@ -1038,11 +1038,11 @@
     },
     "MPI": {
       "recommended_weights": {
-        "funding_rate": 0.2823,
-        "put_call": 0.2258,
-        "liquidation": 0.1613,
-        "basis": 0.1613,
-        "open_interest": 0.1694
+        "funding_rate": 0.2792,
+        "put_call": 0.2233,
+        "liquidation": 0.165,
+        "basis": 0.165,
+        "open_interest": 0.1675
       },
       "detail": {
         "status": "ok",
@@ -1050,15 +1050,15 @@
         "avg_abs_correlation": {
           "funding_rate": 0.0,
           "put_call": 0.0,
-          "liquidation": 0.286,
-          "basis": 0.286,
+          "liquidation": 0.261,
+          "basis": 0.261,
           "open_interest": 0.0
         },
         "independence_score": {
           "funding_rate": 1.0,
           "put_call": 1.0,
-          "liquidation": 0.714,
-          "basis": 0.714,
+          "liquidation": 0.739,
+          "basis": 0.739,
           "open_interest": 1.0
         },
         "original_weights": {
@@ -1072,9 +1072,9 @@
     }
   },
   "afe_macd_signal": -1.0,
-  "afe_bb_width": 0.0206,
+  "afe_bb_width": 0.0207,
   "afe_vwap": 0.0,
-  "afe_obv_norm": 0.0763,
+  "afe_obv_norm": 0.0743,
   "afe_available": true,
   "xgb_meta_prediction": 2.85,
   "xgb_meta_confidence": 0.903,
@@ -1101,9 +1101,9 @@
   },
   "dw_sfc_adjustment": 0.0,
   "dw_available": true,
-  "mpi_score": 57.5,
-  "mpi_stress": 0.35,
-  "mpi_label": "NEUTRAL",
+  "mpi_score": 49.5,
+  "mpi_stress": 0.5,
+  "mpi_label": "CAUTIOUS",
   "mpi_available": true,
   "mpi_components": {
     "funding_rate": {
@@ -1117,9 +1117,9 @@
       "contribution": -0.01
     },
     "liquidation": {
-      "score": 0.3,
+      "score": 0.7,
       "weight": 0.2,
-      "contribution": -0.04
+      "contribution": 0.04
     },
     "basis": {
       "score": 0.65,
@@ -1162,7 +1162,7 @@
   "mtf_available": true,
   "ewma_corrected": false,
   "ewma_available": false,
-  "ewma_display_value": 49.78,
+  "ewma_display_value": 50.38,
   "ewma_note": "display-only: correction computed but NOT applied (unvalidated damper)",
   "adv_regime": null,
   "adv_crisis_prob": null,
@@ -1172,13 +1172,13 @@
   "adv_regime_reliable": false,
   "adv_regime_fit_rows": 127,
   "adv_regime_note": "insufficient daily history for k-means+Markov regime (127 rows < 250); label/probabilities not published",
-  "adv_uncertainty": 0.488,
+  "adv_uncertainty": 0.403,
   "adv_confidence": "LOW_CONFIDENCE",
   "adv_trends_recession": 0.95,
   "adv_trends_crash": 0.95,
   "adv_reddit_sentiment": 0.0,
   "adv_reddit_label": "NEUTRAL",
-  "adv_cg_dd_ath": -0.628,
+  "adv_cg_dd_ath": -0.63,
   "bt_sharpe": 0.95,
   "bt_sharpe_low": 0.11,
   "bt_sharpe_high": 1.79,
@@ -1188,7 +1188,7 @@
   "bt_win_rate_high": 0.523,
   "bt_return": 0.265,
   "bt_periods": 1883,
-  "bt_stability": 0.422,
+  "bt_stability": 0.423,
   "bt_calibration_note": "Limited stress events in training window \u2014 metrics are upper-bound estimates",
   "bt_label": "ESTIMATED (heuristic formula, not walk-forward validated)",
   "wfv_available": true,
@@ -1220,7 +1220,7 @@
   "wfv_gap_30d_era_stable_block": false,
   "wfv_n_stress_pct": 29.0,
   "wfv_label": "WALK-FORWARD VALIDATED \u2014 reduced 4-input proxy (price, DXY, M2, FNG; St/Ft=0), NOT the full 90+ method live score",
-  "kelly_p_win": 0.171,
+  "kelly_p_win": 0.18,
   "kelly_b_payoff": 2.0,
   "kelly_fraction": 0.0,
   "kelly_half": 0.0,
@@ -1229,14 +1229,14 @@
   "signal_decision": "CASH",
   "signal_threshold_mult": 1.0,
   "signal_type": "STRESS",
-  "signal_strength": 0.996,
-  "calibrated_confidence": 0.421,
+  "signal_strength": 1.0,
+  "calibrated_confidence": 0.423,
   "reliability": "LOW",
   "reliability_reason": "LOW agreement (<0.50) \u2014 no consensus",
   "timing_precision": "LOW",
-  "alert_window_days": 31.9,
+  "alert_window_days": 31.6,
   "timeframe": "MONTHLY",
-  "readiness_score": 0.086,
+  "readiness_score": 0.09,
   "shock_factor": 0.0,
   "shock_event": null,
   "shock_severity": "NONE",
@@ -1251,7 +1251,7 @@
   "m68_available": true,
   "m68_agent_loaded": false,
   "m68_affects_sfc_score": false,
-  "m69_systemic_risk": 0.2275,
+  "m69_systemic_risk": 0.2271,
   "m69_btc_systemic_risk": 1.0,
   "m69_market_regime": "NORMAL",
   "m69_correlation_breakdown": false,
@@ -1318,35 +1318,35 @@
   "m71_lime_top_1_pct": 18.0,
   "m71_lime_top_3": "M1_KLR, M20_OBI, M25_Minsky",
   "prob_dist_available": true,
-  "predicted_mean": 49.78,
-  "predicted_std": 13.14,
-  "var_95": 28.16,
-  "es_975": 19.06,
-  "ci_90_lower": 28.16,
-  "ci_90_upper": 71.39,
-  "prob_stress": 0.9703,
-  "prob_critical": 0.4932,
-  "prob_crash_10pct": 0.2182,
-  "prob_calm": 0.0041,
+  "predicted_mean": 50.38,
+  "predicted_std": 13.01,
+  "var_95": 28.98,
+  "es_975": 19.97,
+  "ci_90_lower": 28.98,
+  "ci_90_upper": 71.79,
+  "prob_stress": 0.9745,
+  "prob_critical": 0.5118,
+  "prob_crash_10pct": 0.2299,
+  "prob_calm": 0.0033,
   "prob_quantiles": {
-    "q_01": 19.21,
-    "q_05": 28.16,
-    "q_10": 32.93,
-    "q_25": 40.92,
-    "q_50": 49.78,
-    "q_75": 58.63,
-    "q_90": 66.62,
-    "q_95": 71.39,
-    "q_99": 80.34
+    "q_01": 20.12,
+    "q_05": 28.98,
+    "q_10": 33.7,
+    "q_25": 41.61,
+    "q_50": 50.38,
+    "q_75": 59.15,
+    "q_90": 67.06,
+    "q_95": 71.79,
+    "q_99": 80.65
   },
-  "prob_sharpe": 0.017,
-  "prob_sortino": 0.026,
+  "prob_sharpe": -0.03,
+  "prob_sortino": -0.044,
   "prob_uncertainty_breakdown": {
     "method_disagreement_sigma": 3.0,
-    "confidence_sigma": 12.43,
+    "confidence_sigma": 12.3,
     "historical_noise_sigma": 3.0,
     "regime_multiplier": 1.0,
-    "final_sigma": 13.14
+    "final_sigma": 13.01
   },
   "dq_available": true,
   "dq_outliers": [],
@@ -1378,14 +1378,14 @@
     "status": "ok",
     "unavailable": []
   },
-  "tail_risk_score": 41.2,
+  "tail_risk_score": 45.2,
   "tail_risk_severity": "ELEVATED",
   "tail_risk_available": true,
   "tail_risk_dimensions": {
     "liquidity_stress": 50.0,
-    "behavior_stress": 30.1,
+    "behavior_stress": 39.1,
     "expectation_shock": 53.8,
-    "leverage": 29.3,
+    "leverage": 36.0,
     "correlation": 50.0
   },
   "tail_risk_active_dims": [
@@ -1435,7 +1435,7 @@
   "transmission_confidence": 0.4,
   "transmission_liquidity_state": "NEUTRAL",
   "transmission_btc_state": "NEUTRAL",
-  "trend_strength_score": 24.6,
+  "trend_strength_score": 24.5,
   "trend_strength_available": true,
   "trend_strength_label": "BROKEN",
   "trend_strength_domains": {
@@ -1444,25 +1444,25 @@
     "structure": 0.5
   },
   "cont_available": true,
-  "cont_bucket": "ELEVATED",
-  "cont_prob_30d": 0.609,
-  "cont_prob_90d": 0.676,
-  "cont_prob_180d": 0.741,
-  "cont_rel_90d": 0.08,
+  "cont_bucket": "STRESS",
+  "cont_prob_30d": 0.513,
+  "cont_prob_90d": 0.455,
+  "cont_prob_180d": 0.502,
+  "cont_rel_90d": -0.141,
   "cont_caveat": "RESEARCH estimate, not the live full-90-method probability. Not blended into signal.",
-  "cont_era3_30d": 0.586,
-  "cont_era3_90d": 0.683,
-  "cont_era3_180d": 0.749,
+  "cont_era3_30d": 0.515,
+  "cont_era3_90d": 0.383,
+  "cont_era3_180d": 0.459,
   "cont_era_stable_30d": null,
   "cont_era_stable_90d": null,
   "cont_era_stable_180d": null,
   "mo_available": true,
-  "mo_score": 30.1,
-  "mo_bias": "BEARISH",
-  "mo_regime_action": "FOLLOW",
-  "mo_bucket": "ELEVATED",
+  "mo_score": 69.9,
+  "mo_bias": "BULLISH",
+  "mo_regime_action": "FADE",
+  "mo_bucket": "STRESS",
   "mo_confidence": 1.0,
-  "mo_action_reason": "ELEVATED regime: era3 continuation holds (p_cont > baseline on weighted horizon vote). Follow momentum.",
+  "mo_action_reason": "STRESS regime: era3 continuation fails/reverses (p_cont < baseline on weighted horizon vote). Fade momentum (contrarian).",
   "mo_caveat": "DISPLAY-ONLY research overlay \u2014 regime-gated momentum (re-combines trend_strength.momentum + trend_continuation buckets). NOT blended into signal / scoring. Unconditional momentum was rejected by purged-CV; this gates it by regime.",
   "funding_available": true,
   "funding_latest": 0.0001,
@@ -1665,15 +1665,15 @@
     },
     "findings": [],
     "live_price": {
-      "data_json_btc": 46781.51,
-      "feed_btc": 46920.69,
-      "divergence_pct": -0.3,
+      "data_json_btc": 46346.93,
+      "feed_btc": 46693.98,
+      "divergence_pct": -0.74,
       "feed_age_s": 1,
       "status": "ok",
       "note": "",
-      "data_json_age_min": 8.6
+      "data_json_age_min": 7.6
     },
-    "generated_at": "2026-12-11T07:27:31.037382+00:00"
+    "generated_at": "2026-12-11T08:33:12.751433+00:00"
   },
   "data_health_html": "",
   "calibration_walkforward": {
@@ -1711,7 +1711,7 @@
       "score_weight": 0
     },
     "conviction": {
-      "value": 0.026,
+      "value": 0.028,
       "inputs": [
         "composite_confidence",
         "method_agreement"
@@ -1720,10 +1720,10 @@
       "score_weight": 0
     },
     "risk_permission": {
-      "value": "reduced",
+      "value": "no_new_risk",
       "inputs": [
-        "zone=ELEVATED",
-        "cascade_risk=0.161"
+        "zone=HIGH",
+        "cascade_risk=0.035"
       ],
       "status": "derived_unvalidated",
       "score_weight": 0
@@ -1731,7 +1731,7 @@
     "note": "Contract objects only: they re-publish existing validated outputs and carry zero weight in the composite. Direction has no demonstrated edge (walk-forward: calibration loses to climatology)."
   },
   "cross_asset": {
-    "generated_at": "2026-12-11T07:24:17.873930Z",
+    "generated_at": "2026-12-11T08:31:17.830491Z",
     "ml_pt_status": "NEUTRAL_CHOP",
     "policy_trap": "BOXED_IN_HAWKISH",
     "yield_oas_regime": "RISK_OFF_RATES_UP",
